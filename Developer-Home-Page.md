@@ -11,7 +11,7 @@ This page provides information on developing the Magic Lantern Android Studio **
 
 ## Dependencies
 
-The following Magic Lantern Android Studio libraries must first be built prior to building the parts.jar library.
+The following Magic Lantern Android Studio libraries must first be built prior to building the mrefs.jar library.
 
 * [mlert.jar](https://github.com/magic-lantern-android-studio/core-runtime/wiki/Developer-Home-Page)
 * [parts.jar](https://github.com/magic-lantern-android-studio/parts-base/wiki/Developer-Home-Page)
