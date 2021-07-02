@@ -1,4 +1,4 @@
-This page provides information on developing the Magic Lantern Android Studio mrefs.jar library.
+This page provides information on developing the Magic Lantern Android Studio **mrefs.jar** library.
 
 # Table of Contents
 
