@@ -13,8 +13,8 @@ This page provides information on developing the Magic Lantern Android Studio **
 
 The following Magic Lantern Android Studio libraries must first be built prior to building the mrefs.jar library.
 
-* [mlert.jar](https://github.com/magic-lantern-android-studio/core-runtime/wiki/Developer-Home-Page)
-* [parts.jar](https://github.com/magic-lantern-android-studio/parts-base/wiki/Developer-Home-Page)
+* Android Magic Lantern Core Runtime Engine Library (see [mlert.jar](https://github.com/magic-lantern-android-studio/core-runtime/wiki/Developer-Home-Page))
+* Android Magic Lantern Application Framework Base Library (see [parts.jar](https://github.com/magic-lantern-android-studio/parts-base/wiki/Developer-Home-Page))
 
 ## Build Application Framework Media Reference library
 
